@@ -1,0 +1,8 @@
+{
+  "title": "Agentic AV Safety Decision Support with Uncertainty Quantification",
+  "upload_type": "software",
+  "description": "Reproducible implementation of an uncertainty-aware, agent-based decision-support pipeline for autonomous-vehicle safety: dataset audit, behaviour prediction, entropy-based uncertainty and calibration, LIME and DiCE analyses, rule-based agents and a closed-loop kinematic evaluation.",
+  "creators": [{"name": "Hamam, Habib", "affiliation": "Université de Moncton", "orcid": "0000-0002-5320-1012"}],
+  "license": "MIT",
+  "keywords": ["autonomous vehicles", "safety", "uncertainty quantification", "explainable AI", "counterfactual explanations", "multi-agent systems"]
+}
